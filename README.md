@@ -2,21 +2,28 @@
 
 作者：黄清浙。
 
-这里是《鹭客诗集》的文字，以及由诗作改编的中文朗诵动画短片。每首诗的文字与视频使用同一个名字，仅扩展名不同，便于对照阅读与观看。
+这里是《鹭客诗集》的文字，以及由诗作改编的中文朗诵动画短片。每首诗的文字与视频使用同一个名字，仅扩展名不同。
 
 ## 目录
 
 - `鹭客诗集.txt` —— 诗集全文（纯文本）。
 - `鹭客诗集-内文.pdf` —— 诗集内文 PDF。
-- `texts/` —— 单首诗文（每首一个 `.txt`）。
-- `videos/` —— 朗诵动画（每首一个 `.mp4`，与 `texts/` 中同名文件对应）。
+- `texts/` —— 单首诗文（`poem-NN.txt`）。
+- `videos/` —— 朗诵动画（`poem-NN.mp4`，与 `texts/` 同名对应）。
 
-## 朗诵动画
+## 朗诵动画（首批 10 / 50 首）
 
-| 诗 | 文字 | 视频 |
-|---|---|---|
-| 秋梦 | [texts/qiumeng.txt](texts/qiumeng.txt) | [videos/qiumeng.mp4](videos/qiumeng.mp4) |
-| 夜赏红花 | [texts/yeshanghonghua.txt](texts/yeshanghonghua.txt) | [videos/yeshanghonghua.mp4](videos/yeshanghonghua.mp4) |
-| 秋叶叹 | [texts/qiuyetan.txt](texts/qiuyetan.txt) | [videos/qiuyetan.mp4](videos/qiuyetan.mp4) |
+| 序号 | 诗 | 文字 | 视频 |
+|---|---|---|---|
+| 01 | 晚舟必归（一） | [texts/poem-01.txt](texts/poem-01.txt) | [videos/poem-01.mp4](videos/poem-01.mp4) |
+| 02 | 秋夜有感（四） | [texts/poem-02.txt](texts/poem-02.txt) | [videos/poem-02.mp4](videos/poem-02.mp4) |
+| 03 | 老父谆谆教诲 | [texts/poem-03.txt](texts/poem-03.txt) | [videos/poem-03.mp4](videos/poem-03.mp4) |
+| 04 | 清平乐· 心多憔悴 | [texts/poem-04.txt](texts/poem-04.txt) | [videos/poem-04.mp4](videos/poem-04.mp4) |
+| 05 | 秋色有感（一） | [texts/poem-05.txt](texts/poem-05.txt) | [videos/poem-05.mp4](videos/poem-05.mp4) |
+| 06 | 秋日有雨（四） | [texts/poem-06.txt](texts/poem-06.txt) | [videos/poem-06.mp4](videos/poem-06.mp4) |
+| 07 | 半梦半醒之间偶得 | [texts/poem-07.txt](texts/poem-07.txt) | [videos/poem-07.mp4](videos/poem-07.mp4) |
+| 08 | 改编歌曲 | [texts/poem-08.txt](texts/poem-08.txt) | [videos/poem-08.mp4](videos/poem-08.mp4) |
+| 09 | 赏生机盎然赞（一） | [texts/poem-09.txt](texts/poem-09.txt) | [videos/poem-09.mp4](videos/poem-09.mp4) |
+| 10 | 老爸小满述怀 | [texts/poem-10.txt](texts/poem-10.txt) | [videos/poem-10.mp4](videos/poem-10.mp4) |
 
-动画为中文朗读，配乐，画面为依诗意绘制的风景，字幕硬烧于画面中。
+动画为中文朗读、配乐，画面依每首诗的诗意现场生成（文生图），字幕硬烧于画面中。
