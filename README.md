@@ -11,7 +11,7 @@
 - texts/ —— 单首诗文（poem-NN.txt）。
 - 朗诵动画视频托管于 https://www.staroceans.com/poem/ ，每首 poem-NN.mp4 与 texts/ 同名对应。
 
-## 朗诵动画（40 / 50 首）
+## 朗诵动画（50 首）
 
 | 序号 | 诗 | 文字 | 视频 |
 |---|---|---|---|
@@ -55,5 +55,15 @@
 | 38 | 游山海歩道林海线有感（一） | [texts/poem-38.txt](texts/poem-38.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-38.mp4) |
 | 39 | 观山海步道（二） | [texts/poem-39.txt](texts/poem-39.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-39.mp4) |
 | 40 | 步道小景（二） | [texts/poem-40.txt](texts/poem-40.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-40.mp4) |
+| 41 | 看统一（一） | [texts/poem-41.txt](texts/poem-41.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-41.mp4) |
+| 42 | 好逍遥 | [texts/poem-42.txt](texts/poem-42.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-42.mp4) |
+| 43 | 汉军出塞图 | [texts/poem-43.txt](texts/poem-43.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-43.mp4) |
+| 44 | 忆鼓浪屿 | [texts/poem-44.txt](texts/poem-44.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-44.mp4) |
+| 45 | 忽然之间（三） | [texts/poem-45.txt](texts/poem-45.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-45.mp4) |
+| 46 | 游泳池述怀 | [texts/poem-46.txt](texts/poem-46.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-46.mp4) |
+| 47 | 筼筜湖夜游有感（二） | [texts/poem-47.txt](texts/poem-47.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-47.mp4) |
+| 48 | 中秋一过天气就凉爽起来了，不禁有感而发 | [texts/poem-48.txt](texts/poem-48.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-48.mp4) |
+| 49 | 筼筜湖畔夜行 | [texts/poem-49.txt](texts/poem-49.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-49.mp4) |
+| 50 | 闲居有感 | [texts/poem-50.txt](texts/poem-50.txt) | [▶ 观看](https://www.staroceans.com/poem/poem-50.mp4) |
 
 动画为中文朗读、配乐，画面依每首诗的诗意现场生成（文生图），字幕硬烧于画面中。
